@@ -1,0 +1,68 @@
+{
+  "id": 10667,
+  "text": "外星猫联盟",
+  "icon": "https://i0.hdslb.com/bfs/garb/a6600f6cf8f48559fddffc5a0745ae1dfdd6370a.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "外星猫联盟_大厨",
+      "url": "https://i0.hdslb.com/bfs/garb/fb07a183e4650fb0e64fc89c526cb197db73ddaa.png"
+    },
+    {
+      "text": "外星猫联盟_流汗",
+      "url": "https://i0.hdslb.com/bfs/garb/460bb0ae62a388cc129c77f5ab41ad228e9eb1e0.png"
+    },
+    {
+      "text": "外星猫联盟_巴巴博弈",
+      "url": "https://i0.hdslb.com/bfs/garb/b9f715c0e428de4f785bf5c83c6b067ad2b2e868.png"
+    },
+    {
+      "text": "外星猫联盟_跳舞",
+      "url": "https://i0.hdslb.com/bfs/garb/f418f2db22aba0ea177f73b42f8134a207774878.png"
+    },
+    {
+      "text": "外星猫联盟_爱心",
+      "url": "https://i0.hdslb.com/bfs/garb/a0b291fc019a611adaa47f8b41330101dffe7662.png"
+    },
+    {
+      "text": "外星猫联盟_凑近",
+      "url": "https://i0.hdslb.com/bfs/garb/445f98b7d218e706d0a7a87bb2df8465be3a3bae.png"
+    },
+    {
+      "text": "外星猫联盟_比划",
+      "url": "https://i0.hdslb.com/bfs/garb/b419620f0eabef1a788a0c5c145e1e317537f70a.png"
+    },
+    {
+      "text": "外星猫联盟_迷茫",
+      "url": "https://i0.hdslb.com/bfs/garb/0ccde773f745a05c40d0d89bcf2429cae789bf36.png"
+    },
+    {
+      "text": "外星猫联盟_躺倒",
+      "url": "https://i0.hdslb.com/bfs/garb/3cfc4de602e194176bc0eddafc135a6367bf585f.png"
+    },
+    {
+      "text": "外星猫联盟_闹闹",
+      "url": "https://i0.hdslb.com/bfs/garb/70ae39519e174362f1d2135c71d5e3da5e7bf171.png"
+    },
+    {
+      "text": "外星猫联盟_跳",
+      "url": "https://i0.hdslb.com/bfs/garb/8fbaa9728f13141364c8935e3648251168aa3ad9.png"
+    },
+    {
+      "text": "外星猫联盟_爆炸",
+      "url": "https://i0.hdslb.com/bfs/garb/f66704a4f413fbf438057e015324ce345dc30759.png"
+    },
+    {
+      "text": "外星猫联盟_滑滑板",
+      "url": "https://i0.hdslb.com/bfs/garb/18b535c24f777b3a4e48cc9d3c1e53462573967a.png"
+    },
+    {
+      "text": "外星猫联盟_哭",
+      "url": "https://i0.hdslb.com/bfs/garb/603b837eb129c3738fe7f0714137088626faed62.png"
+    },
+    {
+      "text": "外星猫联盟_乐乐",
+      "url": "https://i0.hdslb.com/bfs/garb/d07efee8f1d8401b55b9624367da39e9a164ef23.png"
+    }
+  ]
+}
