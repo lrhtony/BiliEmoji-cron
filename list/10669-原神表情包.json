@@ -1,0 +1,28 @@
+{
+  "id": 10669,
+  "text": "原神表情包",
+  "icon": "https://i0.hdslb.com/bfs/garb/cc29ca8442fc4a7bbd63b63551cfb203734301a4.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "原神表情包_你好",
+      "url": "https://i0.hdslb.com/bfs/garb/9f56d15c558956d7c464e4bc77f76589263dd8dc.png"
+    },
+    {
+      "text": "原神表情包_爱心",
+      "url": "https://i0.hdslb.com/bfs/garb/c0a55d47076cd20ce0697d38f71bf8770ba68630.png"
+    },
+    {
+      "text": "原神表情包_流口水",
+      "url": "https://i0.hdslb.com/bfs/garb/6056ef0eddd92819420317ba9042cd0d593290dc.png"
+    },
+    {
+      "text": "原神表情包_纠结",
+      "url": "https://i0.hdslb.com/bfs/garb/4334ef5c8b3f7de27b88483b3c93d2f7818ce96c.png"
+    },
+    {
+      "text": "原神表情包_哭泣",
+      "url": "https://i0.hdslb.com/bfs/garb/aee98d23500712aa01828a81ac58572d25d3853c.png"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": 10670,
+  "text": "小圆企鹅",
+  "icon": "https://i0.hdslb.com/bfs/garb/c133ce514a68fbf91fcbb166ae2c02882c347701.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "小圆企鹅_咕咕嘎嘎",
+      "url": "https://i0.hdslb.com/bfs/garb/d2ef5fb58eeab44546dfbc8c3c89c00c2da8d4c3.png"
+    },
+    {
+      "text": "小圆企鹅_好",
+      "url": "https://i0.hdslb.com/bfs/garb/eac0d009813155a980c750acf2f8708a9133bb13.png"
+    },
+    {
+      "text": "小圆企鹅_倒立",
+      "url": "https://i0.hdslb.com/bfs/garb/fe3d1d6a52a3212b4f2a9da271e13efa88c3e6a7.png"
+    },
+    {
+      "text": "小圆企鹅_加载",
+      "url": "https://i0.hdslb.com/bfs/garb/3961e644fe5c5716894213b2c3477a7d61b0f62f.png"
+    },
+    {
+      "text": "小圆企鹅_墨镜",
+      "url": "https://i0.hdslb.com/bfs/garb/88b47a7e47b5e23f5eaf147db26ee24625781908.png"
+    },
+    {
+      "text": "小圆企鹅_开饭",
+      "url": "https://i0.hdslb.com/bfs/garb/5a4a6e4b0cbd9858299a96dfbe2c65321e6b5966.png"
+    },
+    {
+      "text": "小圆企鹅_烦恼",
+      "url": "https://i0.hdslb.com/bfs/garb/5648f044ed2ad5f9b60dd34bfc3dacc16e3f8c89.png"
+    },
+    {
+      "text": "小圆企鹅_干嘛",
+      "url": "https://i0.hdslb.com/bfs/garb/f4e9691b5772ec5d9fa84db8a40b6ea57f076b32.png"
+    },
+    {
+      "text": "小圆企鹅_察觉",
+      "url": "https://i0.hdslb.com/bfs/garb/4359d0f1dd7e4d924941220f6e01c37d18c2331e.png"
+    },
+    {
+      "text": "小圆企鹅_看手机",
+      "url": "https://i0.hdslb.com/bfs/garb/b8acd3656179e71944da76f658d2dca9ce899488.png"
+    },
+    {
+      "text": "小圆企鹅_吃冰棍",
+      "url": "https://i0.hdslb.com/bfs/garb/3e2e8b87d9c0730219c27d27e7e021db601c3692.png"
+    },
+    {
+      "text": "小圆企鹅_睡觉",
+      "url": "https://i0.hdslb.com/bfs/garb/7c49a48c7dbd040c8a8c6b9240e6bd1d815a4857.png"
+    },
+    {
+      "text": "小圆企鹅_降温",
+      "url": "https://i0.hdslb.com/bfs/garb/1efce82e4154581a067c58525614da5ea1f1c492.png"
+    },
+    {
+      "text": "小圆企鹅_破壳",
+      "url": "https://i0.hdslb.com/bfs/garb/8ff49fb1df609de7b2d51857b3c24db0b2aa8c4e.png"
+    },
+    {
+      "text": "小圆企鹅_泡澡",
+      "url": "https://i0.hdslb.com/bfs/garb/5f6e36d619ce17a5e1250a5954b1ceff74a6be66.png"
+    }
+  ]
+}
