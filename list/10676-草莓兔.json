@@ -1,0 +1,68 @@
+{
+  "id": 10676,
+  "text": "草莓兔",
+  "icon": "https://i0.hdslb.com/bfs/garb/e6d1d9e814dd731aa4b5878a1ae1434b462a19dd.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "草莓兔_喜欢",
+      "url": "https://i0.hdslb.com/bfs/garb/34224cc8439b15a1963591f5f3e9c6ad7fedabd5.png"
+    },
+    {
+      "text": "草莓兔_歌唱",
+      "url": "https://i0.hdslb.com/bfs/garb/1aa5eb1726737c28628f97031073b7c73846e4bf.png"
+    },
+    {
+      "text": "草莓兔_草莓兔",
+      "url": "https://i0.hdslb.com/bfs/garb/18c7d92160ce16fc2425269828958ac4f6fa7b1c.png"
+    },
+    {
+      "text": "草莓兔_闪亮",
+      "url": "https://i0.hdslb.com/bfs/garb/476348b69cb71f2c89560025f14ff13c1a7979fd.png"
+    },
+    {
+      "text": "草莓兔_嘻嘻",
+      "url": "https://i0.hdslb.com/bfs/garb/3fb66ac80459341fae13bfc85e8c6dfb97a1f6a9.png"
+    },
+    {
+      "text": "草莓兔_星星",
+      "url": "https://i0.hdslb.com/bfs/garb/4a0edeafbcad17fbae4b49e67d41799b2ee2e0e9.png"
+    },
+    {
+      "text": "草莓兔_晚安",
+      "url": "https://i0.hdslb.com/bfs/garb/158c46add1ef7b0fb663a748f20e4e7e37e84751.png"
+    },
+    {
+      "text": "草莓兔_草莓花",
+      "url": "https://i0.hdslb.com/bfs/garb/ff6a9b5fa07e7a4ebc9d5df50943c0f0b421676a.png"
+    },
+    {
+      "text": "草莓兔_生气",
+      "url": "https://i0.hdslb.com/bfs/garb/5f89b52a9ac8a4d4e6a2c09fe3ac376834d60edf.png"
+    },
+    {
+      "text": "草莓兔_哭",
+      "url": "https://i0.hdslb.com/bfs/garb/15e48849a00f18122cd5d52625891927021330e4.png"
+    },
+    {
+      "text": "草莓兔_演奏",
+      "url": "https://i0.hdslb.com/bfs/garb/e3ffd5f247a1ae67f92a655e0ccbc413e77dd968.png"
+    },
+    {
+      "text": "草莓兔_发愁",
+      "url": "https://i0.hdslb.com/bfs/garb/e37b313bf1f77a468581e4819dc96af08e12800c.png"
+    },
+    {
+      "text": "草莓兔_泡泡",
+      "url": "https://i0.hdslb.com/bfs/garb/cb41a3c7c38ab9f4b6c4f32bcc8d281828db00b8.png"
+    },
+    {
+      "text": "草莓兔_流口水",
+      "url": "https://i0.hdslb.com/bfs/garb/9711ab00c69a072be4fb29b308dab009804504bc.png"
+    },
+    {
+      "text": "草莓兔_草莓",
+      "url": "https://i0.hdslb.com/bfs/garb/80e62626d83ca0da2e37f0e7fd0daa7724661099.png"
+    }
+  ]
+}
