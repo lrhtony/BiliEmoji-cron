@@ -1,0 +1,68 @@
+{
+  "id": 10689,
+  "text": "莓果包",
+  "icon": "https://i0.hdslb.com/bfs/garb/522ef95079df6ee6338e96592e06f90b386a38dd.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "莓果包_点赞",
+      "url": "https://i0.hdslb.com/bfs/garb/02b85a942fb5d37b96bd94acdc3895bb7b05103d.png"
+    },
+    {
+      "text": "莓果包_失落",
+      "url": "https://i0.hdslb.com/bfs/garb/42fd82004819cb2d6a9c4b59f14f52c199f50037.png"
+    },
+    {
+      "text": "莓果包_舔",
+      "url": "https://i0.hdslb.com/bfs/garb/b0835bc3986144f2ade325250a56dd12e15afa85.png"
+    },
+    {
+      "text": "莓果包_乐",
+      "url": "https://i0.hdslb.com/bfs/garb/acde915802605bd9e5b9d3273daa1ca0ef57fa91.png"
+    },
+    {
+      "text": "莓果包_哭哭",
+      "url": "https://i0.hdslb.com/bfs/garb/9b84fddbd75da51a4fcc7bf32fc6f2bf6bb0e640.png"
+    },
+    {
+      "text": "莓果包_惊讶",
+      "url": "https://i0.hdslb.com/bfs/garb/e6ce9735ad49216f7068081f6036b4967f07456b.png"
+    },
+    {
+      "text": "莓果包_沮丧",
+      "url": "https://i0.hdslb.com/bfs/garb/479c1f0d07b37b5c22b125164af2300cfcb50d95.png"
+    },
+    {
+      "text": "莓果包_睡觉",
+      "url": "https://i0.hdslb.com/bfs/garb/595bce07a1988f8773460a6f9fbe24b8cd450dd2.png"
+    },
+    {
+      "text": "莓果包_呼气",
+      "url": "https://i0.hdslb.com/bfs/garb/84b238f565d72c0cb6c38cc09ee36a14b81deb7d.png"
+    },
+    {
+      "text": "莓果包_吃饱了",
+      "url": "https://i0.hdslb.com/bfs/garb/d1dfd1cbb430c519b847e2e2450bdd47364b94ce.png"
+    },
+    {
+      "text": "莓果包_吃瓜",
+      "url": "https://i0.hdslb.com/bfs/garb/96f886a1676043eb3e470485525a225956db5e07.png"
+    },
+    {
+      "text": "莓果包_放松",
+      "url": "https://i0.hdslb.com/bfs/garb/b2b3e45c9f8d08db75facb6879cc9d27fb7aa155.png"
+    },
+    {
+      "text": "莓果包_小蛋糕",
+      "url": "https://i0.hdslb.com/bfs/garb/52204fb31adb0a53fa905c86cd1f8736005e5a87.png"
+    },
+    {
+      "text": "莓果包_鼠鼠",
+      "url": "https://i0.hdslb.com/bfs/garb/1601c0ae5ac522786671372f8246f2ceaa03cca5.png"
+    },
+    {
+      "text": "莓果包_看看我",
+      "url": "https://i0.hdslb.com/bfs/garb/d8b20ca1f474fb1b435c618ab5c9cc39662743f7.png"
+    }
+  ]
+}
