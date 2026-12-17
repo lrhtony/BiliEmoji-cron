@@ -1,0 +1,128 @@
+{
+  "id": 10698,
+  "text": "魔法航线",
+  "icon": "https://i0.hdslb.com/bfs/garb/2def87fbaabb7cadb56b701a5720a03b33f5eb8a.png",
+  "resource_type": 1,
+  "emote": [
+    {
+      "text": "魔法航线_早安",
+      "url": "https://i0.hdslb.com/bfs/garb/130af94ea666e24dea371d354f879354442ade65.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/aaa12a4b05c6a3ea019206da1572d44c4361be82.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/1432bcf1ecae434129f5e6a87c84bc00acea1e89.webp"
+    },
+    {
+      "text": "魔法航线_晚安",
+      "url": "https://i0.hdslb.com/bfs/garb/5821b5f437eb7ec2e6a52a2f2c7de0adb8001475.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/517d7aee74501a7ad897aa768e647535fee67931.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/6577611dab4e55823010ad680ab3cfeda8f9a41e.webp"
+    },
+    {
+      "text": "魔法航线_收到",
+      "url": "https://i0.hdslb.com/bfs/garb/341304c61bbbb6a9151072650f097d64ba65b9bf.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/5f56d066ab36539809f927443ddfae03304bf9b8.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/3caa6f0b88ed7a95f8f27b2813bbe200e73c20fb.webp"
+    },
+    {
+      "text": "魔法航线_谢谢",
+      "url": "https://i0.hdslb.com/bfs/garb/d30374482091ebd508ed070d4c636440e1a9b7a4.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/2df84f778d652ce723f230d3d03c5afa441f1c0f.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/31479895f0a29d4a0c5cdfca1b520c8f249a89c1.webp"
+    },
+    {
+      "text": "魔法航线_吃惊",
+      "url": "https://i0.hdslb.com/bfs/garb/207dd2d118bd16f27d3254730e316d429294a610.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/e888db12e0b1c3a9b77d72cfc64cd7282bc438e3.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/442a1685feb5fa615a1ba103d30d64f1388f636b.webp"
+    },
+    {
+      "text": "魔法航线_加油",
+      "url": "https://i0.hdslb.com/bfs/garb/69363c6164eaa5d71ae2fb546b904fa7944cade8.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/5d576bbfc705d32e6a12b0aaa8090b2181167288.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/08893bb57c40420ea5d09b35e3641490775eaf59.webp"
+    },
+    {
+      "text": "魔法航线_好运",
+      "url": "https://i0.hdslb.com/bfs/garb/18935880429395675fc45a1b0ad968db13c324a6.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/445e5ed1c16668586f051fc898837697dd67a0a9.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/a3284065a0314078182d81e3f668d1593942c483.webp"
+    },
+    {
+      "text": "魔法航线_抱抱",
+      "url": "https://i0.hdslb.com/bfs/garb/a1730649094811824ae67495f75051b708074de4.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/93ca187506b17918b5a0aecb77bae71a5b0da6c9.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/2d34b8b9a94882c6191c5c916e134ed6fb5810d9.webp"
+    },
+    {
+      "text": "魔法航线_投币",
+      "url": "https://i0.hdslb.com/bfs/garb/253d98e0ecfd6b06cbff5b18a65174e47b66e831.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/b38c9d3c745611fb967a57d12e11752360820d27.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/07c70e551e7be83e68cc71f96eadd2efeb9ba4e3.webp"
+    },
+    {
+      "text": "魔法航线_治愈",
+      "url": "https://i0.hdslb.com/bfs/garb/4218382cb2f7d9713ef0043672059d09835d88cd.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/306552d3412a46d133f069a29fe7597180dc9738.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/0a0aff74664768969b1b8c61aaf7331c7f079eae.webp"
+    },
+    {
+      "text": "魔法航线_思考中",
+      "url": "https://i0.hdslb.com/bfs/garb/a221e86678128185532f264ebc3e7957448dffca.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/b496e92b1a596f4de1cb655138e623a587a4fedf.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/315d5e7130bb55301e539ca0e74abe9eb420be81.webp"
+    },
+    {
+      "text": "魔法航线_学习中",
+      "url": "https://i0.hdslb.com/bfs/garb/010ee6ae948b202fb5cd18ed44d1caab52b6c9b2.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/896bcb2c6fd480e7399ffe6d16e2dc783f6f7400.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/b08b1bdec9330809467d7ef82db437fff0db56d3.webp"
+    },
+    {
+      "text": "魔法航线_等一下",
+      "url": "https://i0.hdslb.com/bfs/garb/30977220a9966c1daa41c1795d42784559db6a5c.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/c2059a1d6de103daa10ca57369540b5f2d23d714.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/ebf374690d6af54899cf67b6b951be8753467a8e.webp"
+    },
+    {
+      "text": "魔法航线_充电中",
+      "url": "https://i0.hdslb.com/bfs/garb/0f81d874b6ddf272904c9d1db9177d243a25941c.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/827562ba177ed2b24f84a9cbdd7b8eaad95a3d77.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/abbe6423f6ae5cc522cf9ddd79b1dc5adc71a53a.webp"
+    },
+    {
+      "text": "魔法航线_抽牌中",
+      "url": "https://i0.hdslb.com/bfs/garb/f314d7ed2d058e7a7bb9f2b0abbf742998e070aa.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/0f5d9dad391a50e625a8e966fd5f67098e18107e.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/5b1f955829472383155ff45cebdbeafa415cdd4b.webp"
+    },
+    {
+      "text": "魔法航线_魔法失败",
+      "url": "https://i0.hdslb.com/bfs/garb/88453ba15e224fc1598038a29d82eb9317b40fe1.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/314f55698188d7fb90b578850baccedbd690daf8.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/258d425eee94269d7d83fe80df8a28881e7d1f27.webp"
+    },
+    {
+      "text": "魔法航线_迷茫",
+      "url": "https://i0.hdslb.com/bfs/garb/9f0bcce67b6e1c487ebb442bb7ff19fb1581cf0e.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/ce7ec6784cb3193f5f7e4e8d42de466361ee3522.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/70a14d25c9fb1cd5f2ac1c67ab4878b33f358752.webp"
+    },
+    {
+      "text": "魔法航线_没电啦",
+      "url": "https://i0.hdslb.com/bfs/garb/ff700b60b9e8d20955357fb220499d95f9896679.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/3192d9cddee0822e8bee997748007b89a7001520.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/ccf992981918907b494e456e49058843443806e3.webp"
+    },
+    {
+      "text": "魔法航线_出发",
+      "url": "https://i0.hdslb.com/bfs/garb/34caed85f7bc110075fc0c7efd7e5955d85bfe51.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/183d85b0a6d6a10ab3c14f4580504971da86a65c.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/c266d1a53659a39744d33316f1e79e2c7d9e210a.webp"
+    },
+    {
+      "text": "魔法航线_一键三连",
+      "url": "https://i0.hdslb.com/bfs/garb/c5b71df19e14eeb0e26cf64e47e733e2806d5966.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/fd7c54057b3933c8e63480ac6cf6720d31e3e3f1.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/591f79a1d9721e3de881bfa1c27f041f45c51b34.webp"
+    }
+  ]
+}
