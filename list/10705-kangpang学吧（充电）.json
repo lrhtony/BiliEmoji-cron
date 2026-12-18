@@ -1,0 +1,32 @@
+{
+  "id": 10705,
+  "text": "kangpang学吧（充电）",
+  "icon": "https://i0.hdslb.com/bfs/garb/8fff7b92c0b9db08b58049b32bd6d53ecb264eed.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "UPOWER_325281342_此题结束",
+      "url": "https://i0.hdslb.com/bfs/garb/0a17e460d89f2fa30b6d0cf96f27a0ebd9d5b682.png"
+    },
+    {
+      "text": "UPOWER_325281342_你这个托",
+      "url": "https://i0.hdslb.com/bfs/garb/7c41c1fe4837fc764b5c0a81dbbd673e5aae19bd.png"
+    },
+    {
+      "text": "UPOWER_325281342_10以内",
+      "url": "https://i0.hdslb.com/bfs/garb/6891add4f7f2f483120a27be01bdb3282af5c02f.png"
+    },
+    {
+      "text": "UPOWER_325281342_有事上奏",
+      "url": "https://i0.hdslb.com/bfs/garb/be11edec1d5622dbff71765873519c99cc069554.png"
+    },
+    {
+      "text": "UPOWER_325281342_垃圾题",
+      "url": "https://i0.hdslb.com/bfs/garb/6f3ffb0c2ad4484eebe516b2a817517910727f33.png"
+    },
+    {
+      "text": "UPOWER_325281342_听到回复",
+      "url": "https://i0.hdslb.com/bfs/garb/954b34e63d6f4ba57f0c24b2745b9d067de50b49.png"
+    }
+  ]
+}
