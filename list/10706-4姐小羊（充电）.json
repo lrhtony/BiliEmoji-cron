@@ -1,0 +1,28 @@
+{
+  "id": 10706,
+  "text": "4姐小羊（充电）",
+  "icon": "https://i0.hdslb.com/bfs/garb/3c485a2c75d926eff2d094a139290e7c0ff95158.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "UPOWER_3626348_偷看",
+      "url": "https://i0.hdslb.com/bfs/garb/30b113b58f2eb88e01ebae8c09386f432d0b5d19.png"
+    },
+    {
+      "text": "UPOWER_3626348_no",
+      "url": "https://i0.hdslb.com/bfs/garb/c9ba7e21f402abd8567cbcd8c23e90c507bc2bbf.png"
+    },
+    {
+      "text": "UPOWER_3626348_气",
+      "url": "https://i0.hdslb.com/bfs/garb/e6a0eeed4015a26c408d7506109b7af54b32b322.png"
+    },
+    {
+      "text": "UPOWER_3626348_呵呵",
+      "url": "https://i0.hdslb.com/bfs/garb/10f94acfe11dc67347f4a513b301b45f88a935b3.png"
+    },
+    {
+      "text": "UPOWER_3626348_你看看你",
+      "url": "https://i0.hdslb.com/bfs/garb/fa4b5abd617cd36faa459bb8ac9dd03386f98c59.png"
+    }
+  ]
+}
