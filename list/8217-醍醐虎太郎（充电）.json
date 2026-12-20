@@ -5,8 +5,52 @@
   "resource_type": 0,
   "emote": [
     {
+      "text": "UPOWER_277598_喝奶茶",
+      "url": "https://i0.hdslb.com/bfs/garb/72712408c03a4e4b0dad5e4986336e35da1682b3.png"
+    },
+    {
+      "text": "UPOWER_277598_睡觉",
+      "url": "https://i0.hdslb.com/bfs/garb/189a884e8069ea1a070cc370e06446409221c106.png"
+    },
+    {
+      "text": "UPOWER_277598_惊",
+      "url": "https://i0.hdslb.com/bfs/garb/b951b910fe125c6bf8be665ab0f3bd268ee12ecc.png"
+    },
+    {
+      "text": "UPOWER_277598_调皮",
+      "url": "https://i0.hdslb.com/bfs/garb/583fe0589f9f810e4f906db6b7c14d78f4d64088.png"
+    },
+    {
+      "text": "UPOWER_277598_呃",
+      "url": "https://i0.hdslb.com/bfs/garb/642e25f2127be5b636c76cf3259aca2a50c51bc0.png"
+    },
+    {
+      "text": "UPOWER_277598_zzz",
+      "url": "https://i0.hdslb.com/bfs/garb/b61014f71a73a0403538f4a6881ad0ff21f98c23.png"
+    },
+    {
+      "text": "UPOWER_277598_生气",
+      "url": "https://i0.hdslb.com/bfs/garb/07f5c2970e8988e7d5cad1c19f4ec801e0f1661a.png"
+    },
+    {
+      "text": "UPOWER_277598_叹气",
+      "url": "https://i0.hdslb.com/bfs/garb/69a0eed348aa80c77b4205561f7b1cbeb8ce748c.png"
+    },
+    {
+      "text": "UPOWER_277598_好耶",
+      "url": "https://i0.hdslb.com/bfs/garb/40cbc860ee595fd338f82b3bd8cc792e8ec087b7.png"
+    },
+    {
+      "text": "UPOWER_277598_问号",
+      "url": "https://i0.hdslb.com/bfs/garb/ced5ff9e4ed52d9cac1b353100dd1861cc9117c1.png"
+    },
+    {
       "text": "UPOWER_277598_海星",
       "url": "https://i0.hdslb.com/bfs/garb/1d1ca29c7f18c4c079600e8541a07c6cfc32c7a6.png"
+    },
+    {
+      "text": "UPOWER_277598_呜呜呜",
+      "url": "https://i0.hdslb.com/bfs/garb/3db2474773886765886128d091cb1e0c37e3ae67.png"
     },
     {
       "text": "UPOWER_277598_耶耶耶",
@@ -15,6 +59,10 @@
     {
       "text": "UPOWER_277598_气",
       "url": "https://i0.hdslb.com/bfs/garb/f148b8def8a2996cee5a51bf26d7a2393fd30c0f.png"
+    },
+    {
+      "text": "UPOWER_277598_看我的",
+      "url": "https://i0.hdslb.com/bfs/garb/9af7283926b2dd151ff7e3b92be81228e512cfbf.png"
     },
     {
       "text": "UPOWER_277598_强劲",
@@ -27,6 +75,14 @@
     {
       "text": "UPOWER_277598_吃肉",
       "url": "https://i0.hdslb.com/bfs/garb/360e9d39386156d28103c8b3c240caeee122b551.png"
+    },
+    {
+      "text": "UPOWER_277598_不懂",
+      "url": "https://i0.hdslb.com/bfs/garb/4e043345692c8384a5cb9dc627143ac3c2f706d7.png"
+    },
+    {
+      "text": "UPOWER_277598_no",
+      "url": "https://i0.hdslb.com/bfs/garb/8c476a8149643178787ae8dbeb64dd893cbd6dfa.png"
     },
     {
       "text": "UPOWER_277598_哎哎哎",
@@ -73,16 +129,16 @@
       "url": "https://i0.hdslb.com/bfs/garb/28e00267c56719c363d8bb7fd8cb572798211b70.png"
     },
     {
-      "text": "UPOWER_277598_躺",
-      "url": "https://i0.hdslb.com/bfs/garb/f8798a05cbc6a3af81ad642896ab5f56399b65f7.png"
-    },
-    {
       "text": "UPOWER_277598_x",
       "url": "https://i0.hdslb.com/bfs/garb/8c476a8149643178787ae8dbeb64dd893cbd6dfa.png"
     },
     {
       "text": "UPOWER_277598_music",
       "url": "https://i0.hdslb.com/bfs/garb/64e813db947f0ba7a4b8cb3bf2fe97ede561b415.png"
+    },
+    {
+      "text": "UPOWER_277598_不说话",
+      "url": "https://i0.hdslb.com/bfs/garb/53dbaa132e7d30c82827a6f2597167dd8740fd56.png"
     }
   ]
 }
