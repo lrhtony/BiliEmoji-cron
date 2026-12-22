@@ -1,0 +1,48 @@
+{
+  "id": 10718,
+  "text": "正直少年李发卡（充电）",
+  "icon": "https://i0.hdslb.com/bfs/garb/98cf3d7e064e70a447b00fb3af62a8d704ae0ffe.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "UPOWER_49922172_yes",
+      "url": "https://i0.hdslb.com/bfs/garb/73b2068f639b3adaa184c2317a4cd75b92c35854.png"
+    },
+    {
+      "text": "UPOWER_49922172_no",
+      "url": "https://i0.hdslb.com/bfs/garb/e156bb79fb58e68cb1e94ae4861ee91f4f48e301.png"
+    },
+    {
+      "text": "UPOWER_49922172_what",
+      "url": "https://i0.hdslb.com/bfs/garb/227e3db7b2d29196975c22bf6007c3fdd880b51b.png"
+    },
+    {
+      "text": "UPOWER_49922172_祈祷",
+      "url": "https://i0.hdslb.com/bfs/garb/42bf6a2583563f30782c082667ed8e3961f57ab8.png"
+    },
+    {
+      "text": "UPOWER_49922172_品鉴中",
+      "url": "https://i0.hdslb.com/bfs/garb/8581bfdde334f7e426f5f8ee4b059898120b65fc.png"
+    },
+    {
+      "text": "UPOWER_49922172_烧水壶",
+      "url": "https://i0.hdslb.com/bfs/garb/d3836419a215ba26cf17f2cea676c03311bcd8dd.png"
+    },
+    {
+      "text": "UPOWER_49922172_生日快乐",
+      "url": "https://i0.hdslb.com/bfs/garb/9c793f6e20816e06fd065b84daa9473019fd8e98.png"
+    },
+    {
+      "text": "UPOWER_49922172_唱歌",
+      "url": "https://i0.hdslb.com/bfs/garb/c7c74268d7e4239f28d5c8e08603e1d700db82c2.png"
+    },
+    {
+      "text": "UPOWER_49922172_赔笑",
+      "url": "https://i0.hdslb.com/bfs/garb/3b28b8ab50bf37e5ad51a76419a28db8d9d34140.png"
+    },
+    {
+      "text": "UPOWER_49922172_玫瑰",
+      "url": "https://i0.hdslb.com/bfs/garb/03ac1c6d6f3a4ec6ef5b94d4bd0df2bb0d5191e7.png"
+    }
+  ]
+}
