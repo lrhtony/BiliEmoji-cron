@@ -1,0 +1,44 @@
+{
+  "id": 10730,
+  "text": "麋鹿小姐姐动态表情包",
+  "icon": "https://i0.hdslb.com/bfs/garb/7a62957a5a137e0638d217f034a9ed5eb82affde.png",
+  "resource_type": 1,
+  "emote": [
+    {
+      "text": "麋鹿小姐姐动态表情包_哇塞",
+      "url": "https://i0.hdslb.com/bfs/garb/0aed973b0eeac377b4f51f238be2a8b802def97a.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/339dc7ac4bb653cce5ff824be492ca474b15a5ba.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/db24b262f2da1fa68380616fa7c43aab03c509ea.webp"
+    },
+    {
+      "text": "麋鹿小姐姐动态表情包_爱心",
+      "url": "https://i0.hdslb.com/bfs/garb/f9df493ae2591d6c38a4a4a9f0a231b2023560ab.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/76cff16e1802c59a14913c050ef2d5b96ae0d358.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/30628b69566a82c4a67a48c3f4a62d4162ff1185.webp"
+    },
+    {
+      "text": "麋鹿小姐姐动态表情包_小礼物",
+      "url": "https://i0.hdslb.com/bfs/garb/e5540e5bb9864e536e2b39c3a59c458f41a9910c.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/2b32af5dfa83b3f3b79b3ce81bebfdbbeca0ca5f.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/d54a63ebea848693a0c25dc32616b811d1d737e7.webp"
+    },
+    {
+      "text": "麋鹿小姐姐动态表情包_救我",
+      "url": "https://i0.hdslb.com/bfs/garb/523783b629dd00e0a782768bdc33a8c258b6d88f.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/e6c7b32e972bc3f06a5c4a392b654aaf28d2484d.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/f43e318f9d197e519b1ee32021030895fcd60ab5.webp"
+    },
+    {
+      "text": "麋鹿小姐姐动态表情包_庆祝",
+      "url": "https://i0.hdslb.com/bfs/garb/1dcd3c43946d2c17c53c0dc69371c9c5882abe72.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/2a724c74a8a4f8f579a0d0f6ee3bae4ae0317981.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/739499828f76e19c8ddd7c8ce228a9745aa66b8a.webp"
+    },
+    {
+      "text": "麋鹿小姐姐动态表情包_圣诞快乐",
+      "url": "https://i0.hdslb.com/bfs/garb/f13a16eb7fdd070a468c85c64407faa8773e81a9.png",
+      "gif_url": "https://i0.hdslb.com/bfs/garb/b585578be9036ba8171b239b6272aff2232cd2f3.gif",
+      "webp_url": "https://i0.hdslb.com/bfs/garb/ab8e01def5d13d75bf3788a22720e825f9cfe172.webp"
+    }
+  ]
+}
