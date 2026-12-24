@@ -1,12 +1,12 @@
 {
   "id": 7861,
   "text": "土豆逗严肃科普（充电）",
-  "icon": "https://i0.hdslb.com/bfs/garb/f5c01449417347bfe70e03dd762e904d17a93d34.png",
+  "icon": "https://i0.hdslb.com/bfs/garb/96a1c3351cb12c2d9467472d497d3130f765dac0.png",
   "resource_type": 0,
   "emote": [
     {
-      "text": "UPOWER_1108508835_豆逗吓",
-      "url": "https://i0.hdslb.com/bfs/garb/74b956f328bb60b890d23b0185c39c351a64e3e7.png"
+      "text": "UPOWER_1108508835_豆逗哭哭",
+      "url": "https://i0.hdslb.com/bfs/garb/8229906c98c4d7b2e613a3dbb377e464ccc5f707.png"
     },
     {
       "text": "UPOWER_1108508835_RAP逗",
@@ -21,24 +21,48 @@
       "url": "https://i0.hdslb.com/bfs/garb/b7b5657fd85d75621c0476f7cf60c3776e7389ce.png"
     },
     {
-      "text": "UPOWER_1108508835_豆逗哇",
-      "url": "https://i0.hdslb.com/bfs/garb/247c548aa2aa4884415f1e0a9423d634bd30c0dc.png"
+      "text": "UPOWER_1108508835_豆逗有礼",
+      "url": "https://i0.hdslb.com/bfs/garb/2b25eda155286b41bf346ad54ea53a41b2c16648.png"
     },
     {
       "text": "UPOWER_1108508835_豆逗抠抠",
       "url": "https://i0.hdslb.com/bfs/garb/13e9327f63ef329ec0be4566e49f3f9a0d4747ba.png"
     },
     {
-      "text": "UPOWER_1108508835_手指豆逗",
-      "url": "https://i0.hdslb.com/bfs/garb/500c805ed30d306b42f6f5f06de7c94a3044d5eb.png"
+      "text": "UPOWER_1108508835_豆逗度假",
+      "url": "https://i0.hdslb.com/bfs/garb/7c1156c9da5f9c264ff4f6477802ce14eedf7826.png"
     },
     {
       "text": "UPOWER_1108508835_搞怪豆逗",
       "url": "https://i0.hdslb.com/bfs/garb/fc8728cf7dd03498fe23463b2ad8c331a9c06398.png"
     },
     {
-      "text": "UPOWER_1108508835_Party逗",
-      "url": "https://i0.hdslb.com/bfs/garb/a2ef290e669db139f7bef407b245539c0673d215.png"
+      "text": "UPOWER_1108508835_豆逗怕怕",
+      "url": "https://i0.hdslb.com/bfs/garb/2db19a5817b2fabcaa61636a58ff54de933477bd.png"
+    },
+    {
+      "text": "UPOWER_1108508835_豆逗开心",
+      "url": "https://i0.hdslb.com/bfs/garb/d20cc6a1c253be3df7f2fdec73c3c8de5ac2afb4.png"
+    },
+    {
+      "text": "UPOWER_1108508835_豆逗怒气",
+      "url": "https://i0.hdslb.com/bfs/garb/98342c457b665b9708960b2891e0f47aa790e8d9.png"
+    },
+    {
+      "text": "UPOWER_1108508835_豆逗发射",
+      "url": "https://i0.hdslb.com/bfs/garb/8c46e9bc3bba78465e63172ea033041f9260e6da.png"
+    },
+    {
+      "text": "UPOWER_1108508835_豆逗爆炸",
+      "url": "https://i0.hdslb.com/bfs/garb/32b7ad5c1e8be829776444ab5ef70ebcca6d8484.png"
+    },
+    {
+      "text": "UPOWER_1108508835_豆逗工作",
+      "url": "https://i0.hdslb.com/bfs/garb/50a97934c0bcd0eb5df655ba37e8734d7a765878.png"
+    },
+    {
+      "text": "UPOWER_1108508835_豆逗嗯嗯",
+      "url": "https://i0.hdslb.com/bfs/garb/b9f4eda837ed81b2258e367e96db780ee2b59c41.png"
     }
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "id": 10740,
+  "text": "圣诞星星",
+  "icon": "https://i0.hdslb.com/bfs/garb/9348ba21c309e3a140a068923fcc80971a9f8bf8.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "圣诞星星_圣",
+      "url": "https://i0.hdslb.com/bfs/garb/5a026ee2f31f43c56da014541e42c21e6ca5c18e.png"
+    },
+    {
+      "text": "圣诞星星_诞",
+      "url": "https://i0.hdslb.com/bfs/garb/8ee2ec02a356e78ec344ffe1273b3649025785ff.png"
+    },
+    {
+      "text": "圣诞星星_快",
+      "url": "https://i0.hdslb.com/bfs/garb/1e45895c7ec0235b2f3118f403057c2c0b8d0243.png"
+    },
+    {
+      "text": "圣诞星星_乐",
+      "url": "https://i0.hdslb.com/bfs/garb/9777f42ebcca3b1106d2d3d474e15f4665cef1e5.png"
+    },
+    {
+      "text": "圣诞星星_袜子",
+      "url": "https://i0.hdslb.com/bfs/garb/f2a3126366926bc2152213593e18e59fca318ada.png"
+    },
+    {
+      "text": "圣诞星星_礼物",
+      "url": "https://i0.hdslb.com/bfs/garb/613ed2e9f57c4401f795e59cd8125751ee1ca800.png"
+    },
+    {
+      "text": "圣诞星星_雪人",
+      "url": "https://i0.hdslb.com/bfs/garb/805297388ef251292425feaeee7180e58e62a6a6.png"
+    },
+    {
+      "text": "圣诞星星_圣诞老人",
+      "url": "https://i0.hdslb.com/bfs/garb/6f69f899dd1bb562470de20f31d66c3e2159a0f5.png"
+    },
+    {
+      "text": "圣诞星星_圣诞帽",
+      "url": "https://i0.hdslb.com/bfs/garb/3d3350789d1d599be5a7379933a8f4ea5d7b3d51.png"
+    },
+    {
+      "text": "圣诞星星_对话框",
+      "url": "https://i0.hdslb.com/bfs/garb/39c3e67cc73ee22b202809289bd964cea4adc087.png"
+    },
+    {
+      "text": "圣诞星星_揶揄",
+      "url": "https://i0.hdslb.com/bfs/garb/5ca89a403d789e5d7e60ae580bc3b3f3c8ef2f6d.png"
+    },
+    {
+      "text": "圣诞星星_想吃",
+      "url": "https://i0.hdslb.com/bfs/garb/28a113bd87c14050f486a0d42fa725c1214b657c.png"
+    },
+    {
+      "text": "圣诞星星_哭",
+      "url": "https://i0.hdslb.com/bfs/garb/9488b95ea49510a2dcac5cd900c3cf7ade4f9453.png"
+    },
+    {
+      "text": "圣诞星星_圣诞花环",
+      "url": "https://i0.hdslb.com/bfs/garb/2f4358e394a39d31f6c24515b185f38c6b952fd6.png"
+    },
+    {
+      "text": "圣诞星星_苹果",
+      "url": "https://i0.hdslb.com/bfs/garb/c7f25bbab2fbf3af8a7964e294887214cdda553e.png"
+    }
+  ]
+}
