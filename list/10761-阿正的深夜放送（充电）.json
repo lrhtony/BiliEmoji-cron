@@ -1,0 +1,88 @@
+{
+  "id": 10761,
+  "text": "阿正的深夜放送（充电）",
+  "icon": "https://i0.hdslb.com/bfs/garb/de6cc0163f9474004628579b70d3a928788b41f4.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "UPOWER_81039939_社恐",
+      "url": "https://i0.hdslb.com/bfs/garb/855de7b3d8ecaa428eb4d189d949650ba998eeae.png"
+    },
+    {
+      "text": "UPOWER_81039939_开心",
+      "url": "https://i0.hdslb.com/bfs/garb/e3f8f0dd5019b02f786357aa18e2425a5e3c078b.png"
+    },
+    {
+      "text": "UPOWER_81039939_爆哭",
+      "url": "https://i0.hdslb.com/bfs/garb/48779a6dbe716709cc5e724b34ef3b31665ad0cd.png"
+    },
+    {
+      "text": "UPOWER_81039939_委屈",
+      "url": "https://i0.hdslb.com/bfs/garb/52be70f33351362311063c9cf5054f775cd63bdd.png"
+    },
+    {
+      "text": "UPOWER_81039939_生气",
+      "url": "https://i0.hdslb.com/bfs/garb/dfa2f036d1852d2427d55a621b191b3c3d0ba30a.png"
+    },
+    {
+      "text": "UPOWER_81039939_震惊",
+      "url": "https://i0.hdslb.com/bfs/garb/905f6cdec258d0a010fe692db4508a84cfca17be.png"
+    },
+    {
+      "text": "UPOWER_81039939_无语",
+      "url": "https://i0.hdslb.com/bfs/garb/1322e3a80ac397cef3c2b5395e9c4347bbc16535.png"
+    },
+    {
+      "text": "UPOWER_81039939_翻白眼",
+      "url": "https://i0.hdslb.com/bfs/garb/332dc55be9167ba69f72e7b9232f0b36d06c35c6.png"
+    },
+    {
+      "text": "UPOWER_81039939_点赞",
+      "url": "https://i0.hdslb.com/bfs/garb/2456ed5b6d94aac41078186cdaa177b97d448010.png"
+    },
+    {
+      "text": "UPOWER_81039939_比心",
+      "url": "https://i0.hdslb.com/bfs/garb/0f55ef9de2b053c405d95163b067165de78de08b.png"
+    },
+    {
+      "text": "UPOWER_81039939_鼓掌",
+      "url": "https://i0.hdslb.com/bfs/garb/28da956da444fc8e24e44bddef2661f48429b60b.png"
+    },
+    {
+      "text": "UPOWER_81039939_加油",
+      "url": "https://i0.hdslb.com/bfs/garb/a30da44e167ad824f3207b4f27ad87be73f08f2d.png"
+    },
+    {
+      "text": "UPOWER_81039939_思考",
+      "url": "https://i0.hdslb.com/bfs/garb/5c854fa7ccb32e2e5c6d312ddb19d0c9344f9526.png"
+    },
+    {
+      "text": "UPOWER_81039939_吃瓜",
+      "url": "https://i0.hdslb.com/bfs/garb/52a98e426e858d002003e37256e3123fbe6569be.png"
+    },
+    {
+      "text": "UPOWER_81039939_摸鱼",
+      "url": "https://i0.hdslb.com/bfs/garb/2e16ec0533569c65143280a5130762adbad8d1ae.png"
+    },
+    {
+      "text": "UPOWER_81039939_晚安",
+      "url": "https://i0.hdslb.com/bfs/garb/56fa9ab17c08594fd3c0bcb242382b02124a92bd.png"
+    },
+    {
+      "text": "UPOWER_81039939_得意",
+      "url": "https://i0.hdslb.com/bfs/garb/b80a5e528b04b74b44f96f8e7202cc1b80f5a905.png"
+    },
+    {
+      "text": "UPOWER_81039939_困",
+      "url": "https://i0.hdslb.com/bfs/garb/ef4abac9b7e64c60ebb475880e50b814789b9251.png"
+    },
+    {
+      "text": "UPOWER_81039939_疑问",
+      "url": "https://i0.hdslb.com/bfs/garb/58c72b71d6219b2c6cd6da1a79962a48f1c9f274.png"
+    },
+    {
+      "text": "UPOWER_81039939_饿",
+      "url": "https://i0.hdslb.com/bfs/garb/f97762f8ca82850d081f0c2dfd4b48ca9b5e59a2.png"
+    }
+  ]
+}
