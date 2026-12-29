@@ -1,0 +1,64 @@
+{
+  "id": 10763,
+  "text": "阿虚-Kurv（充电）",
+  "icon": "https://i0.hdslb.com/bfs/garb/99ab4d5e613b012c0f327f1eee12bf0a1b95b896.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "UPOWER_27308366_熬夜",
+      "url": "https://i0.hdslb.com/bfs/garb/aedc988964839f1749577695305b7da6aba809d7.png"
+    },
+    {
+      "text": "UPOWER_27308366_擦汗",
+      "url": "https://i0.hdslb.com/bfs/garb/34d737bcd4b5181b855b0391452a6e409bafa5f9.png"
+    },
+    {
+      "text": "UPOWER_27308366_你好",
+      "url": "https://i0.hdslb.com/bfs/garb/bd23f6e532823a676ee9472bb1f04379e3daa533.png"
+    },
+    {
+      "text": "UPOWER_27308366_擦汗笑",
+      "url": "https://i0.hdslb.com/bfs/garb/fb21ba933949e5c5e17f023afdc0f41085ef1299.png"
+    },
+    {
+      "text": "UPOWER_27308366_泪目",
+      "url": "https://i0.hdslb.com/bfs/garb/a1ac7393dc1aa391402626d10f80c04e45ace3fd.png"
+    },
+    {
+      "text": "UPOWER_27308366_大叫",
+      "url": "https://i0.hdslb.com/bfs/garb/a7bb2c56c290a8f1ff9d7c7dc88380a115662e57.png"
+    },
+    {
+      "text": "UPOWER_27308366_思考",
+      "url": "https://i0.hdslb.com/bfs/garb/8879339932b522dea5b91ab4cbe657911be6f5c5.png"
+    },
+    {
+      "text": "UPOWER_27308366_点赞",
+      "url": "https://i0.hdslb.com/bfs/garb/278ca085000d01b72d154dd56fe1bd57e2297d6f.png"
+    },
+    {
+      "text": "UPOWER_27308366_慌了丝瓜",
+      "url": "https://i0.hdslb.com/bfs/garb/409ee67d121704d71b8b57fc3e2a1be19604abbf.png"
+    },
+    {
+      "text": "UPOWER_27308366_无语NEW",
+      "url": "https://i0.hdslb.com/bfs/garb/bda7f3ee165acf43f08753133d12a5cb44381456.png"
+    },
+    {
+      "text": "UPOWER_27308366_惊吓NEW",
+      "url": "https://i0.hdslb.com/bfs/garb/84e929edcbe5b4d0c27b1d739c3714ef6707cef2.png"
+    },
+    {
+      "text": "UPOWER_27308366_疑问NEW",
+      "url": "https://i0.hdslb.com/bfs/garb/250e65557ce629af0623f11ad4b3ea874b028de7.png"
+    },
+    {
+      "text": "UPOWER_27308366_送花NEW",
+      "url": "https://i0.hdslb.com/bfs/garb/4c65e4213d9fd6d1c284cab6d6f17975b34700b9.png"
+    },
+    {
+      "text": "UPOWER_27308366_笑哭NEW",
+      "url": "https://i0.hdslb.com/bfs/garb/de1cc23ae7710822f2bd237731a49a3b15e9f60b.png"
+    }
+  ]
+}
