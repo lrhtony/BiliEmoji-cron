@@ -1,0 +1,68 @@
+{
+  "id": 10773,
+  "text": "天使小白猫2",
+  "icon": "https://i0.hdslb.com/bfs/garb/aca45fd7f29f53599fff97ed8dc6dd5b2990a95f.png",
+  "resource_type": 0,
+  "emote": [
+    {
+      "text": "天使小白猫2_打call",
+      "url": "https://i0.hdslb.com/bfs/garb/f763ab3120aa7a0f2c4734b33f1a5470e59e3f5c.png"
+    },
+    {
+      "text": "天使小白猫2_唱歌",
+      "url": "https://i0.hdslb.com/bfs/garb/e3b6a0ace0f0adbc206e704b633b56fbca22da44.png"
+    },
+    {
+      "text": "天使小白猫2_神圣",
+      "url": "https://i0.hdslb.com/bfs/garb/ab7986f0171f3b9b9610c8498b0ca1bc36a8d466.png"
+    },
+    {
+      "text": "天使小白猫2_害羞",
+      "url": "https://i0.hdslb.com/bfs/garb/2cd51e8530cd0a7ea7617569e025f1093a05f31e.png"
+    },
+    {
+      "text": "天使小白猫2_庆祝",
+      "url": "https://i0.hdslb.com/bfs/garb/b8973215944aa71669d26d611f97b514eb0cce00.png"
+    },
+    {
+      "text": "天使小白猫2_期待",
+      "url": "https://i0.hdslb.com/bfs/garb/5fef98317aa805a3437283212bcffaeb5e098a11.png"
+    },
+    {
+      "text": "天使小白猫2_礼物",
+      "url": "https://i0.hdslb.com/bfs/garb/1df975e59e564220a334e99ab264874420d98b14.png"
+    },
+    {
+      "text": "天使小白猫2_爱你",
+      "url": "https://i0.hdslb.com/bfs/garb/9561394ab0cf3d5d89e0d0e51ecf9e2289d04e64.png"
+    },
+    {
+      "text": "天使小白猫2_摸头",
+      "url": "https://i0.hdslb.com/bfs/garb/bec785de05d9359517965d1f694f9c35113dea54.png"
+    },
+    {
+      "text": "天使小白猫2_下饭",
+      "url": "https://i0.hdslb.com/bfs/garb/8b7ad872354e26b253888d2bdf47bb6b5592f27a.png"
+    },
+    {
+      "text": "天使小白猫2_晕乎乎",
+      "url": "https://i0.hdslb.com/bfs/garb/de62706ce25464e7625f3d6f41ef114f94bdbe30.png"
+    },
+    {
+      "text": "天使小白猫2_思考",
+      "url": "https://i0.hdslb.com/bfs/garb/e24cbfcab3f8de12cd70927a95147f01ac13fdf6.png"
+    },
+    {
+      "text": "天使小白猫2_生气",
+      "url": "https://i0.hdslb.com/bfs/garb/1883882e6404645851830ca4e0808a616321ffe0.png"
+    },
+    {
+      "text": "天使小白猫2_对",
+      "url": "https://i0.hdslb.com/bfs/garb/e9c9af22e1eb5baeb990e4d4a763ba9955161358.png"
+    },
+    {
+      "text": "天使小白猫2_错",
+      "url": "https://i0.hdslb.com/bfs/garb/a339fef417ccc7e43a762f9f12185073c958b9a8.png"
+    }
+  ]
+}
